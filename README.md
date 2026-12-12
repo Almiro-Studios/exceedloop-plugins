@@ -1,6 +1,6 @@
 # ExceedLoop plugins
 
-Plugins and MCP setup for ExceedLoop products, for Cursor, Claude Code, VS Code and any MCP client. All servers are remote (streamable HTTP) and sign in with your ExceedLoop account through OAuth.
+Plugins and MCP setup for ExceedLoop products, for Cursor, Claude Code, VS Code and any MCP client. All servers are remote (streamable HTTP) and sign in with your ExceedLoop account. Specs, Sketchpad and Guardcell use OAuth; Observe signs in from inside the session.
 
 | Product | What it does | MCP URL | Cursor |
 |---|---|---|---|
@@ -30,7 +30,7 @@ claude mcp add --transport http exceedloop-observe https://observe.exceedloop.ai
 
 ## Claude.ai, ChatGPT and other clients
 
-Add a custom connector with the MCP URL from the table and sign in with your ExceedLoop account.
+Add a custom connector with the MCP URL from the table and sign in with your ExceedLoop account. Observe does not publish OAuth discovery metadata yet, so Claude.ai's connector sign-in may not work for it.
 
 ## VS Code
 

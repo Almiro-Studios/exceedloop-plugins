@@ -5,13 +5,13 @@ ExceedLoop Observe shows every request across your apps. With the plugin install
 ## What it adds
 
 - The remote MCP server `https://observe.exceedloop.ai/mcp` (streamable HTTP).
-- Sign-in with your ExceedLoop account through OAuth the first time a tool is used. No API keys to paste.
+- Sign-in with your ExceedLoop account from inside the session: the server offers the `mcp_auth_start` and `mcp_auth_poll` tools, and your agent shows you a link to approve in the browser. No API keys to paste.
 - Two skills: `observe-investigate` (find the cause of a fault) and `observe-ingestion` (send traces, logs and metrics from an app).
 
 ## Setup
 
 1. Install the plugin, or add the MCP server URL above as a custom connector.
-2. Ask your agent something like "which services had errors in the last hour?" and sign in when the browser opens.
+2. Ask your agent something like "which services had errors in the last hour?" and approve the sign-in link your agent shows you.
 
 You need an ExceedLoop account. Learn more at https://observe.exceedloop.ai.
 
@@ -34,7 +34,7 @@ The plugin runs no local code. It registers one remote MCP server and bundles th
 
 ## Troubleshooting
 
-- **No sign-in window:** run `/mcp` in Claude Code, pick the server and choose Authenticate.
+- **No sign-in link:** ask your agent to start the Observe sign-in (`mcp_auth_start`), open the link, then ask it to finish (`mcp_auth_poll`). Observe does not publish OAuth discovery metadata, so the `/mcp` Authenticate button may not work.
 - **Signed in but tools fail:** check that your account has access to the organisation or project, then sign out and in again.
 - **Server not listed:** run `/plugin` and check that the plugin is installed and enabled, then restart the session.
 
