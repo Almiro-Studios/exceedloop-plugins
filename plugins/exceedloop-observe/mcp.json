@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "exceedloop-observe": {
+      "type": "http",
+      "url": "https://observe.exceedloop.ai/mcp"
+    }
+  }
+}

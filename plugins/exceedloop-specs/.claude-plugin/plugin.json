@@ -1,6 +1,7 @@
 {
   "name": "exceedloop-specs",
-  "version": "1.1.0",
+  "version": "1.1.1",
+  "icon": "./.claude-plugin/icon.png",
   "description": "ExceedLoop Specs: spec-driven delivery for AI agent teams. Plans, solutions, ADRs, UX docs, tasks, rules and skills over MCP.",
   "author": {
     "name": "ExceedLoop",
@@ -25,4 +26,3 @@
   "termsOfServiceUrl": "https://app.exceedloop.ai/legal/terms",
   "documentationUrl": "https://github.com/Almiro-Studios/exceedloop-plugins#readme"
 }
-

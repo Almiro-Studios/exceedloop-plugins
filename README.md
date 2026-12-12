@@ -7,6 +7,7 @@ Plugins and MCP setup for ExceedLoop products, for Cursor, Claude Code, VS Code 
 | [ExceedLoop Specs](plugins/exceedloop-specs) | Plans, solution docs, ADRs, UX docs, tasks, rules and skills. | `https://app.exceedloop.ai/api/mcp` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=exceedloop-specs&config=eyJ1cmwiOiJodHRwczovL2FwcC5leGNlZWRsb29wLmFpL2FwaS9tY3AifQ==) |
 | [ExceedLoop Sketchpad](plugins/exceedloop-sketchpad) | Design canvas: pages, components, PNG renders, code export. | `https://sketchpad.exceedloop.ai/mcp` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=exceedloop-sketchpad&config=eyJ1cmwiOiJodHRwczovL3NrZXRjaHBhZC5leGNlZWRsb29wLmFpL21jcCJ9) |
 | [ExceedLoop Guardcell](plugins/exceedloop-guardcell) | Security scans for code, containers and IaC; findings and fixes. | `https://api.guardcell.dev/api/mcp` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=exceedloop-guardcell&config=eyJ1cmwiOiJodHRwczovL2FwaS5ndWFyZGNlbGwuZGV2L2FwaS9tY3AifQ==) |
+| [ExceedLoop Observe](plugins/exceedloop-observe) | Traces, logs and issues across your apps; compare time ranges, service health. | `https://observe.exceedloop.ai/mcp` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=exceedloop-observe&config=eyJ1cmwiOiJodHRwczovL29ic2VydmUuZXhjZWVkbG9vcC5haS9tY3AifQ==) |
 
 ## Claude Code
 
@@ -15,6 +16,7 @@ Plugins and MCP setup for ExceedLoop products, for Cursor, Claude Code, VS Code 
 /plugin install exceedloop-specs@exceedloop
 /plugin install exceedloop-sketchpad@exceedloop
 /plugin install exceedloop-guardcell@exceedloop
+/plugin install exceedloop-observe@exceedloop
 ```
 
 Or without plugins:
@@ -23,6 +25,7 @@ Or without plugins:
 claude mcp add --transport http exceedloop-specs https://app.exceedloop.ai/api/mcp
 claude mcp add --transport http exceedloop-sketchpad https://sketchpad.exceedloop.ai/mcp
 claude mcp add --transport http exceedloop-guardcell https://api.guardcell.dev/api/mcp
+claude mcp add --transport http exceedloop-observe https://observe.exceedloop.ai/mcp
 ```
 
 ## Claude.ai, ChatGPT and other clients
@@ -37,6 +40,7 @@ Add a custom connector with the MCP URL from the table and sign in with your Exc
     "exceedloop-specs": { "type": "http", "url": "https://app.exceedloop.ai/api/mcp" },
     "exceedloop-sketchpad": { "type": "http", "url": "https://sketchpad.exceedloop.ai/mcp" },
     "exceedloop-guardcell": { "type": "http", "url": "https://api.guardcell.dev/api/mcp" }
+    "exceedloop-observe": { "type": "http", "url": "https://observe.exceedloop.ai/mcp" },
   }
 }
 ```

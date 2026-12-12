@@ -1,0 +1,26 @@
+{
+  "name": "exceedloop-observe",
+  "version": "1.0.0",
+  "description": "ExceedLoop Observe: see every request across your apps. Search traces, logs and issues, compare time ranges and check service health over MCP.",
+  "author": {
+    "name": "ExceedLoop",
+    "email": "sales@exceedloop.ai",
+    "url": "https://exceedloop.ai"
+  },
+  "homepage": "https://observe.exceedloop.ai",
+  "repository": "https://github.com/Almiro-Studios/exceedloop-plugins",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "observability",
+    "tracing",
+    "logs",
+    "opentelemetry",
+    "issues",
+    "exceedloop"
+  ],
+  "displayName": "ExceedLoop Observe",
+  "logo": "assets/logo.png",
+  "category": "integrations",
+  "mcpServers": "./mcp.json"
+}

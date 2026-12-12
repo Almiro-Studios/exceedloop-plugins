@@ -24,6 +24,11 @@
       "name": "exceedloop-guardcell",
       "source": "./plugins/exceedloop-guardcell",
       "description": "ExceedLoop Guardcell: security scanning for code, containers and IaC. Request scans, read findings and report fixes over MCP."
+    },
+    {
+      "name": "exceedloop-observe",
+      "source": "./plugins/exceedloop-observe",
+      "description": "ExceedLoop Observe: see every request across your apps. Search traces, logs and issues, compare time ranges and check service health over MCP."
     }
   ]
 }

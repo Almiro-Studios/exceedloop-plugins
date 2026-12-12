@@ -1,6 +1,7 @@
 {
   "name": "exceedloop-guardcell",
-  "version": "1.0.1",
+  "version": "1.1.0",
+  "icon": "./.claude-plugin/icon.png",
   "description": "ExceedLoop Guardcell: security scanning for code, containers and IaC. Request scans, read findings and report fixes over MCP.",
   "author": {
     "name": "ExceedLoop",
