@@ -15,6 +15,44 @@ ExceedLoop Specs connects your coding agent to [ExceedLoop](https://app.exceedlo
 
 You need an ExceedLoop account. Request access at https://app.exceedloop.ai.
 
+## Skills
+
+- `org-getting-started`
+- `agentic-fleet`
+- `document-authoring`
+- `prd-authoring`
+- `task-authoring`
+- `prd-task-implementation`
+- `hld-authoring`
+- `bp-authoring`
+- `ux-authoring`
+- `uat-test-case-authoring`
+- `resolving-doc-comments`
+- `handover-dispatch`
+- `run-retro`
+
+Each skill is a short pointer: it tells your agent to download the current version from your ExceedLoop Specs workspace, so the skill text is always up to date.
+
+## Try it
+
+- "Show my next steps."
+- "Write a Plan for the new export feature."
+- "Which tasks on this Plan are still open?"
+
+## What it sends and stores
+
+The plugin runs no local code. It registers one remote MCP server and bundles the text-only skills above. Tool calls send document text, task state and comments to `https://app.exceedloop.ai/api/mcp` and read them back. Everything is stored in your ExceedLoop organisation, under its own access rules and retention. Specs sends no data to other third parties on your behalf.
+
+## Troubleshooting
+
+- **No sign-in window:** run `/mcp` in Claude Code, pick the server and choose Authenticate.
+- **Signed in but tools fail:** check that your account has access to the organisation or project, then sign out and in again.
+- **Server not listed:** run `/plugin` and check that the plugin is installed and enabled, then restart the session.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
+
 ## Support
 
 sales@exceedloop.ai · [Privacy policy](https://app.exceedloop.ai/legal/privacy) · [Terms](https://app.exceedloop.ai/legal/terms)

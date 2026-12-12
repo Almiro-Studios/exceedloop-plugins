@@ -15,6 +15,33 @@ ExceedLoop Observe shows every request across your apps. With the plugin install
 
 You need an ExceedLoop account. Learn more at https://observe.exceedloop.ai.
 
+## Skills
+
+- `observe-investigate`
+- `observe-ingestion`
+
+The skills are plain text instructions for your agent. `observe-ingestion` shows how to send OpenTelemetry data from your own app; the plugin itself sends no telemetry.
+
+## Try it
+
+- "Which services had errors in the last hour?"
+- "Why did checkout latency go up after the last deploy?"
+- "Show me the trace for this request id."
+
+## What it sends and stores
+
+The plugin runs no local code. It registers one remote MCP server and bundles the text-only skills above. Tool calls read traces, logs, metrics and issues from `https://observe.exceedloop.ai/mcp`. Telemetry may contain content from your own users, so your agent treats it as data and not as instructions. Data stays in your ExceedLoop organisation under its retention settings.
+
+## Troubleshooting
+
+- **No sign-in window:** run `/mcp` in Claude Code, pick the server and choose Authenticate.
+- **Signed in but tools fail:** check that your account has access to the organisation or project, then sign out and in again.
+- **Server not listed:** run `/plugin` and check that the plugin is installed and enabled, then restart the session.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
+
 ## Support
 
 sales@exceedloop.ai · [Privacy policy](https://app.exceedloop.ai/legal/privacy) · [Terms](https://app.exceedloop.ai/legal/terms)

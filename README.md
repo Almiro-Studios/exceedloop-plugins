@@ -39,13 +39,25 @@ Add a custom connector with the MCP URL from the table and sign in with your Exc
   "servers": {
     "exceedloop-specs": { "type": "http", "url": "https://app.exceedloop.ai/api/mcp" },
     "exceedloop-sketchpad": { "type": "http", "url": "https://sketchpad.exceedloop.ai/mcp" },
-    "exceedloop-guardcell": { "type": "http", "url": "https://api.guardcell.dev/api/mcp" }
-    "exceedloop-observe": { "type": "http", "url": "https://observe.exceedloop.ai/mcp" },
+    "exceedloop-guardcell": { "type": "http", "url": "https://api.guardcell.dev/api/mcp" },
+    "exceedloop-observe": { "type": "http", "url": "https://observe.exceedloop.ai/mcp" }
   }
 }
 ```
 
-All three servers are in the official MCP Registry as `ai.exceedloop/specs`, `ai.exceedloop/sketchpad` and `ai.exceedloop/guardcell`.
+Specs, Sketchpad and Guardcell are in the official MCP Registry as `ai.exceedloop/specs`, `ai.exceedloop/sketchpad` and `ai.exceedloop/guardcell`.
+
+## Trust and data
+
+Each plugin registers one remote MCP server and bundles text-only skills. A plugin runs no local code, installs no packages and reads no files on your machine. When a tool runs, your agent sends that request to the ExceedLoop server over HTTPS, signed in as you. See each plugin's README for what it sends and what it keeps. Make sure you trust a plugin before you install it.
+
+## Plugin names
+
+The `name` of each plugin (`exceedloop-specs`, `exceedloop-sketchpad`, `exceedloop-guardcell`, `exceedloop-observe`) is a permanent slug that installs depend on. Change the label users see with `displayName`, not `name`.
+
+## License
+
+[MIT](LICENSE). Each plugin folder carries its own copy.
 
 ## Support
 
