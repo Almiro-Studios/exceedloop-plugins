@@ -7,7 +7,7 @@ Plugins and MCP setup for ExceedLoop products, for Cursor, Claude Code, VS Code 
 | [ExceedLoop Specs](plugins/exceedloop-specs) | Plans, solution docs, ADRs, UX docs, tasks, rules and skills. | `https://app.exceedloop.ai/api/mcp` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=exceedloop-specs&config=eyJ1cmwiOiJodHRwczovL2FwcC5leGNlZWRsb29wLmFpL2FwaS9tY3AifQ==) |
 | [ExceedLoop Sketchpad](plugins/exceedloop-sketchpad) | Design canvas: pages, components, PNG renders, code export. | `https://sketchpad.exceedloop.ai/mcp` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=exceedloop-sketchpad&config=eyJ1cmwiOiJodHRwczovL3NrZXRjaHBhZC5leGNlZWRsb29wLmFpL21jcCJ9) |
 | [ExceedLoop Guardcell](plugins/exceedloop-guardcell) | Security scans for code, containers and IaC; findings and fixes. | `https://api.guardcell.dev/api/mcp` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=exceedloop-guardcell&config=eyJ1cmwiOiJodHRwczovL2FwaS5ndWFyZGNlbGwuZGV2L2FwaS9tY3AifQ==) |
-| [ExceedLoop Observe](plugins/exceedloop-observe) | Traces, logs and issues across your apps; compare time ranges, service health. | `https://observe.exceedloop.ai/mcp` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=exceedloop-observe&config=eyJ1cmwiOiJodHRwczovL29ic2VydmUuZXhjZWVkbG9vcC5haS9tY3AifQ==) |
+| [ExceedLoop Observe](plugins/exceedloop-observe) | Traces, logs and issues across your apps; compare time ranges, service health. Team and Enterprise plans only. | `https://observe.exceedloop.ai/mcp` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=exceedloop-observe&config=eyJ1cmwiOiJodHRwczovL29ic2VydmUuZXhjZWVkbG9vcC5haS9tY3AifQ==) |
 
 ## Claude Code
 

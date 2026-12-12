@@ -2,6 +2,8 @@
 
 ExceedLoop Observe shows every request across your apps. With the plugin installed, your agent can list projects and services, search traces and logs, open an issue with its stack and affected requests, run a query, compare two time ranges, and read service health, so it can find the cause of a fault from real data.
 
+**Availability:** Observe is part of the ExceedLoop Team and Enterprise plans. Personal and Pro accounts cannot sign in to Observe.
+
 ## What it adds
 
 - The remote MCP server `https://observe.exceedloop.ai/mcp` (streamable HTTP).
