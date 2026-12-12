@@ -20,7 +20,7 @@
     "exceedloop"
   ],
   "displayName": "ExceedLoop Observe",
-  "logo": "assets/logo.png",
+  "logo": ".claude-plugin/icon.png",
   "category": "integrations",
   "mcpServers": "./mcp.json"
 }

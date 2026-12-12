@@ -20,7 +20,7 @@
     "exceedloop"
   ],
   "displayName": "ExceedLoop Sketchpad",
-  "logo": "assets/logo.svg",
+  "logo": ".claude-plugin/icon.png",
   "category": "integrations",
   "mcpServers": "./mcp.json"
 }
