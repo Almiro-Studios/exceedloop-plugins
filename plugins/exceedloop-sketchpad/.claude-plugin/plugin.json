@@ -1,6 +1,6 @@
 {
   "name": "exceedloop-sketchpad",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "icon": "./.claude-plugin/icon.png",
   "description": "ExceedLoop Sketchpad: a design canvas for AI agents. Build pages and components, render them to PNG and export code over MCP.",
   "author": {
